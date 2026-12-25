@@ -122,3 +122,17 @@ https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest/1.m3u8
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest/4.m3u8
 #EXTINF:-1 group-title="أطفال",طه للأطفال
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
+#EXTINF:-1 group-title="أفلام ومسلسلات",MBC دراما مسلسلات تاريخية ودينية
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+#EXTINF:-1 group-title="أفلام ومسلسلات",باب الحارة مسلسل تاريخي SD
+https://shd-amg-fast.edgenextcdn.net/tx010/144p-d/index.m3u8
+#EXTINF:-1 group-title="أفلام ومسلسلات",باب الحارة مسلسل تاريخي HD
+https://shd-amg-fast.edgenextcdn.net/tx010/1080p-d/index.m3u8
+#EXTINF:-1 group-title="أفلام ومسلسلات",أفلام عربية SD
+https://shd-amg-fast.edgenextcdn.net/tx001/144p-d/index.m3u8
+#EXTINF:-1 group-title="أفلام ومسلسلات",أفلام عربية HD
+https://shd-amg-fast.edgenextcdn.net/tx001/1080p-d/index.m3u8
+#EXTINF:-1 group-title="أفلام ومسلسلات",مرايا مسلسل SD
+https://shd-amg-fast.edgenextcdn.net/tx008/144p-d/index.m3u8
+#EXTINF:-1 group-title="أفلام ومسلسلات",مرايا مسلسل HD
+https://shd-amg-fast.edgenextcdn.net/tx008/1080p-d/index.m3u8
