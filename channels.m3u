@@ -5,10 +5,8 @@ https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
 https://live-hls-apps-ajm-fa.getaj.net/AJM/05.m3u8
 #EXTINF:-1 group-title="أخبار",الجزيرة مباشر HD
 https://live-hls-apps-ajm-fa.getaj.net/AJM/01.m3u8
-#EXTINF:-1 group-title="أخبار",الحدث SD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/manifest/video/288p350kbps/video.m3u8
-#EXTINF:-1 group-title="أخبار",الحدث HD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/manifest/video/1080p2400kbps/video.m3u8
+#EXTINF:-1 group-title="أخبار",الحدث
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
 #EXTINF:-1 group-title="أخبار",العربية أعمال SD
 https://live.alarabiya.net/alarabiapublish/aswaaq.smil/alarabiapublish/aswaaq_240p/chunks.m3u8
 #EXTINF:-1 group-title="أخبار",العربية أعمال HD
@@ -37,10 +35,8 @@ https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/chunklist_b2700000.m
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv_360p.m3u8?sid=dbv0U-n970ONjW-SnuWoDQ&bvr_flags=1&bvr_ch=alghadtv&bvr_bw=400000
 #EXTINF:-1 group-title="أخبار",الغد HD
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv_1080p.m3u8?sid=dbv0U-n970ONjW-SnuWoDQ&bvr_flags=1&bvr_ch=alghadtv&bvr_bw=2500000
-#EXTINF:-1 group-title="عامة",MBC 1 SD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/manifest/video/288p350kbps/video.m3u8
-#EXTINF:-1 group-title="عامة",MBC 1 HD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/manifest/video/1080p2400kbps/video.m3u8
+#EXTINF:-1 group-title="عامة",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 #EXTINF:-1 group-title="عامة",العراقية
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 #EXTINF:-1 group-title="عامة",عجمان
@@ -57,23 +53,15 @@ https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/chunk
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist/3.m3u8
 #EXTINF:-1 group-title="دينية",اقرأ HD
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist/0.m3u8
-#EXTINF:-1 group-title="أخبار",الإخبارية السعودية SD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/manifest/video/288p350kbps/video.m3u8
-#EXTINF:-1 group-title="أخبار",الإخبارية السعودية HD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/manifest/video/1080p2400kbps/video.m3u8
+#EXTINF:-1 group-title="أخبار",الإخبارية السعودية
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 group-title="أخبار",AL24 News الجزائرية
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
-#EXTINF:-1 group-title="عامة",السعودية SD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/manifest/video/288p350kbps/video.m3u8
-#EXTINF:-1 group-title="عامة",السعودية HD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/manifest/video/1080p2400kbps/video.m3u8
 #EXTINF:-1 group-title="أطفال",سبيستون
 #EXTVLCOPT:http-referrer=https://spacetoon.com
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 group-title="أطفال",MBC 3 SD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/manifest/video/288p350kbps/video.m3u8
-#EXTINF:-1 group-title="أطفال",MBC 3 HD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/manifest/video/1080p2400kbps/video.m3u8
+#EXTINF:-1 group-title="أطفال",MBC 3
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 #EXTINF:-1 group-title="أطفال",أطفال ومواهب
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 #EXTINF:-1 group-title="أطفال",عمو يزيد الجزائرية
