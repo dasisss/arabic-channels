@@ -97,3 +97,15 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/360p/index.m3u8?
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/source/index.m3u8?s=643339adeabcd73c0e3ef14b
 #EXTINF:-1 group-title="دينية",إذاعة الشارقة للقرآن
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+#EXTINF:-1 group-title="وثائقية",الشرق الوثائقية SD
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/asharqdocumentarypublish/asharqdocumentary_240p/chunks_dvr.m3u8
+#EXTINF:-1 group-title="وثائقية",الشرق الوثائقية HD
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/asharqdocumentarypublish/asharqdocumentary_source/chunks_dvr.m3u8
+#EXTINF:-1 group-title="وثائقية",الشرق ديسكفري SD
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/asharqdiscoverypublish/asharqd_240p/chunks_dvr.m3u8
+#EXTINF:-1 group-title="وثائقية",الشرق ديسكفري HD
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/asharqdiscoverypublish/asharqd_source/chunks_dvr.m3u8
+#EXTINF:-1 group-title="وثائقية",العربية برامج وثائقية SD
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/alarabiapublish/aaprograms_360p/chunks.m3u8
+#EXTINF:-1 group-title="وثائقية",العربية برامج وثائقية HD
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/alarabiapublish/aaprograms_source/chunks.m3u8
