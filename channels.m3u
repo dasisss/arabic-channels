@@ -67,12 +67,9 @@ https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/manifest/video/288p350kbps/video.m3u8
 #EXTINF:-1 group-title="عامة",السعودية HD
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/manifest/video/1080p2400kbps/video.m3u8
-#EXTINF:-1 group-title="أطفال",سبيستون SD
+#EXTINF:-1 group-title="أطفال",سبيستون
 #EXTVLCOPT:http-referrer=https://spacetoon.com
-https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/ST_MENA_NEXT_360p.m3u8?pkg_media=video&pkg_alone=1&pkg_hm=r9p2hjipmw2kl.m3u8&pkg_svc=1&pkg_vcodec=avc1
-#EXTINF:-1 group-title="أطفال",سبيستون HD
-#EXTVLCOPT:http-referrer=https://spacetoon.com
-https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/ST_MENA_NEXT_1080p.m3u8?pkg_media=video&pkg_alone=1&pkg_hm=r9p2hjipmw2kl.m3u8&pkg_svc=1&pkg_vcodec=avc1
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 group-title="أطفال",MBC 3 SD
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/manifest/video/288p350kbps/video.m3u8
 #EXTINF:-1 group-title="أطفال",MBC 3 HD
