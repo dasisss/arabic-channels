@@ -110,11 +110,15 @@ https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx010/144p-d/index.m3u8
 #EXTINF:-1 group-title="أفلام ومسلسلات",باب الحارة مسلسل تاريخي HD
 https://shd-amg-fast.edgenextcdn.net/tx010/1080p-d/index.m3u8
-#EXTINF:-1 group-title="أفلام ومسلسلات",أفلام عربية SD
-https://shd-amg-fast.edgenextcdn.net/tx001/144p-d/index.m3u8
-#EXTINF:-1 group-title="أفلام ومسلسلات",أفلام عربية HD
-https://shd-amg-fast.edgenextcdn.net/tx001/1080p-d/index.m3u8
-#EXTINF:-1 group-title="أفلام ومسلسلات",مرايا مسلسل SD
-https://shd-amg-fast.edgenextcdn.net/tx008/144p-d/index.m3u8
-#EXTINF:-1 group-title="أفلام ومسلسلات",مرايا مسلسل HD
-https://shd-amg-fast.edgenextcdn.net/tx008/1080p-d/index.m3u8
+#EXTINF:-1 group-title="دينية",الشارقة SD
+https://live.kwikmotion.com/smc1live/smc1tv.smil/smc1publish/smc1tvhd_240p/chunks.m3u8
+#EXTINF:-1 group-title="دينية",الشارقة HD
+https://live.kwikmotion.com/smc1live/smc1tv.smil/smc1publish/smc1tvhd_source/chunks.m3u8
+#EXTINF:-1 group-title="دينية",مكملين SD
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8
+#EXTINF:-1 group-title="دينية",مكملين HD
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b3128000.m3u8
+#EXTINF:-1 group-title="دينية",الحوار SD
+https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/chunklist_b928000.m3u8
+#EXTINF:-1 group-title="دينية",الحوار HD
+https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/chunklist_b3128000.m3u8
